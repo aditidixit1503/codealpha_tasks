@@ -1,0 +1,51 @@
+body{
+    background-color: plum;
+}
+
+.center{
+    text-align: center;
+}
+
+.container{
+    margin: 0 auto;
+}
+
+.flex{
+    display: flex;
+}
+
+.button{
+    padding: 9px;
+    height: 65px;
+    width: 75px;
+    margin: 0 3px;
+    border: 2px solid rgb(2, 1, 1);
+    cursor: pointer;
+    border-radius: 9px;
+    background-color: seashell;
+}
+
+.flex-col{
+flex-direction: column;
+}
+
+.item-content{
+    align-items: center;
+}
+
+.row{
+    margin: 8px 0;
+}
+
+.row input{
+    margin: 0%;
+    padding: 11px 42px;
+    border: 2px solid black;
+    border-radius: 5px;
+
+}
+
+button.button:hover{
+    background-color: rgb(2, 1, 1);
+    color: white;
+}
